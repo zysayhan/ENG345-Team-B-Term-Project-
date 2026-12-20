@@ -1,0 +1,24 @@
+{
+ "random_split_sessions_in_both": 59,
+ "grouped_split_sessions_in_both": 0,
+ "models": [
+  {
+   "model": "k-NN",
+   "features": "Statistical (83)",
+   "random_split_accuracy": 0.9821356069833537,
+   "session_split_accuracy": 0.9715793747462445
+  },
+  {
+   "model": "Decision Tree",
+   "features": "Statistical (83)",
+   "random_split_accuracy": 0.97442143727162,
+   "session_split_accuracy": 0.9723913926106375
+  },
+  {
+   "model": "Random Forest",
+   "features": "Statistical (83)",
+   "random_split_accuracy": 0.9833536337799431,
+   "session_split_accuracy": 0.9772634997969956
+  }
+ ]
+}

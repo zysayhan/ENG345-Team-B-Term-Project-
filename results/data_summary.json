@@ -1,0 +1,38 @@
+{
+ "n_samples": 12420,
+ "shape": [
+  11,
+  61
+ ],
+ "n_values": 8333820,
+ "n_nan": 0,
+ "n_inf": 0,
+ "n_duplicate_matrices": 0,
+ "min_db": -190.69,
+ "max_db": -38.659,
+ "class_counts": [
+  5720,
+  6700
+ ],
+ "sessions_per_class": [
+  27,
+  32
+ ],
+ "duplicate_copy_check": {
+  "identical": 17485,
+  "different": 0,
+  "missing_in_copy": 0
+ },
+ "n_train": 9957,
+ "n_test": 2463,
+ "train_sessions": 48,
+ "test_sessions": 11,
+ "train_class_counts": [
+  4568,
+  5389
+ ],
+ "test_class_counts": [
+  1152,
+  1311
+ ]
+}

@@ -1,0 +1,18 @@
+# datasets (download instructions in data/raw/README.md)
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/.gitkeep
+
+# saved models: only the final model (8.5 MB) is committed so the demo runs without retraining
+models/saved_models/*.joblib
+!models/saved_models/final_model.joblib
+
+# Python / Jupyter / environments
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.DS_Store
